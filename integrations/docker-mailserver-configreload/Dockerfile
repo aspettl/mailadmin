@@ -1,3 +1,6 @@
+# syntax=docker/dockerfile:1
+# check=skip=SecretsUsedInArgOrEnv;error=true
+
 FROM python:3.15-alpine
 LABEL maintainer="aaron@spettl.de"
 
