@@ -1,0 +1,18 @@
+{{- if .Values.mailConfigClaim }}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mailadmin-{{ .Release.Name }}
+data:
+  nginx.conf: |
+    events {}
+    http {
+      log_format webhook '$uri';
+      access_log /var/log/webhook/access.log webhook;
+      server {
+        listen 127.0.0.1:8080;
+        location = /reload { return 204; }
+        location / { access_log off; return 404; }
+      }
+    }
+{{- end }}

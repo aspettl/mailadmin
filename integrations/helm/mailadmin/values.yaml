@@ -1,0 +1,15 @@
+# Existing Secret with DATABASE_URL, SECRET_KEY_BASE and API_TOKEN.
+existingSecret: ""
+
+mailserverHostname: mail.example.com
+webmailHostname: webmail.example.com
+
+# Leave empty until the database is populated. Setting this enables writes
+# to docker-mailserver's existing ReadWriteMany configuration claim.
+mailConfigClaim: ""
+mailConfigSubPath: ""
+
+images:
+  mailadmin: aspettl/mailadmin:edge
+  configreload: aspettl/docker-mailserver-configreload:edge
+  nginx: nginx:stable-alpine
