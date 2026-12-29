@@ -1,0 +1,4 @@
+apiVersion: v2
+name: mailadmin
+description: Mailadmin and configreload for an existing docker-mailserver installation
+version: 0.1.0

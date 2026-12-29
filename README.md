@@ -91,6 +91,8 @@ that new subdomains must not belong to a domain of a different user.
 ## Integration into docker-mailserver
 
 See `docker-compose.yml` and `integrations/docker-mailserver-configreload`.
+For Kubernetes, see the [example Helm chart](integrations/helm/README.md)
+for use alongside docker-mailserver.
 
 ## Integration into Roundcube
 
